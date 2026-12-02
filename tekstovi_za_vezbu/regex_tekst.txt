@@ -1,0 +1,165 @@
+THE GREENFIELD INSTITUTE FOR MOLECULAR BIOLOGY
+Annual Newsletter - Volume 12, Issue 3
+Published: 14 March 2025
+
+=====================================================================
+
+A WORD FROM THE DIRECTOR
+
+Dear colleagues, students and friends,
+
+It is my great pleasure to welcome you to the spring edition of our newsletter. The past year has been one of the busiest in the history of the Greenfield Institute. We hired eleven new researchers, opened two new laboratories, and published more than forty peer-reviewed papers. None of this would have been possible without the hard work of our staff and the generous support of our partners.
+
+As always, if you have any questions, comments or suggestions, please do not hesitate to contact my office directly at director@greenfield-institute.example.org or by phone at +1 (555) 201-4400. My assistant, Ms. Laura Bennett, can also be reached at laura.bennett@greenfield-institute.example.org during regular office hours (Monday to Friday, 9:00 AM - 5:00 PM).
+
+Sincerely,
+Prof. Daniel R. Whitmore
+Director, Greenfield Institute for Molecular Biology
+
+=====================================================================
+
+NEW LABORATORIES OPEN THEIR DOORS
+
+In January we officially opened the Laboratory for Computational Genomics on the third floor of Building C. The lab is led by Dr. Hannah Okafor, who joined us from a research group in Edinburgh. Her team focuses on the analysis of large sequencing datasets and the development of open-source tools for variant calling. Students interested in internships can write to h.okafor@genomics.greenfield-institute.example.org or visit the lab website at https://genomics.greenfield-institute.example.org/internships.
+
+The second new facility is the Plant Stress Physiology Unit, located in the renovated greenhouse complex behind the main parking lot. Dr. Marco Bellini and his team study how crops such as wheat and maize respond to drought, heat and high salinity. The unit has already received a three-year grant worth $1,250,000 from the National Agricultural Research Fund. More details are available at http://www.plantstress.example.com and on the project blog at www.plantstress.example.com/blog/2025/01/opening-day.html. Questions about greenhouse access should be sent to greenhouse-access@plantstress.example.com, while equipment bookings are handled by the technician, Mr. Tomasz Nowak (tomasz_nowak88@mail.example.net, extension 3317).
+
+=====================================================================
+
+UPCOMING EVENTS
+
+1) Spring Seminar Series
+Every Wednesday from 2 April 2025 to 28 May 2025, at 4:30 PM, in Lecture Hall B-104.
+Registration is free but mandatory. Please register online at https://events.greenfield-institute.example.org/register?event=spring-seminars&year=2025 before 25/03/2025. For questions, contact the seminar coordinator, Dr. Priya Raman, at PRaman@Greenfield-Institute.Example.org or call 555-201-4471.
+
+2) Workshop: "Introduction to Python for Biologists"
+Dates: 12.05.2025 - 16.05.2025
+Location: Computer Lab C-301
+Instructor: Dr. Aleksa Petrovic (a.petrovic@uni-novisad.example.rs)
+This five-day hands-on workshop covers the basics of Python programming, working with files, regular expressions, and the Biopython library. Participants will learn how to parse FASTA and GenBank files, search for motifs such as GAATTC (the EcoRI restriction site) and TATAAA (a typical TATA box), and automate repetitive laboratory tasks. The registration fee is EUR 150 for students and EUR 300 for other participants. Course materials will be posted at https://github.example.com/greenfield/python-for-biologists. Local participants from Serbia can also call our partner office in Novi Sad at +381 21 555 0193 or +381 (0)21 555-0194.
+
+3) International Symposium on Microbial Ecology
+Dates: September 8-11, 2025
+Venue: Lakeside Conference Center, 1200 Harbor Drive, Springfield, IL 62701
+Abstract submission deadline: 2025-06-30
+Submit abstracts through the portal at https://symposium.microbe-eco.example.org/abstracts/submit. Early registration ends on July 15, 2025. Hotel reservations can be made by calling the Lakeside Hotel at (555) 330-9000 or toll-free at 1-800-555-0147. The organizing committee can be contacted at info@microbe-eco.example.org, and press inquiries should go to press.office@microbe-eco.example.org.
+
+=====================================================================
+
+RESEARCH HIGHLIGHTS
+
+Antibiotic resistance in soil bacteria
+A team led by Dr. Samuel Achebe has identified a new family of beta-lactamase genes in soil samples collected from twelve agricultural sites. The most interesting variant, provisionally named gfiB-7, was found in 37% of the samples. The sequence has been deposited in GenBank under accession number MN908947, and the protein sequence is available under the identifier QHD43416.1. A short fragment of the coding region reads ATGAAACGCATTAGCACCACCATTACCACCACCATCACC, and the team noticed that the motif CACCACC appears several times in a row. The full paper is available at https://doi.example.org/10.5555/gfi.2025.0042. For collaboration, write to s.achebe@greenfield-institute.example.org.
+
+Tumor suppressor variants in a regional cohort
+Dr. Elena Kovacs and her students analyzed the TP53 gene (reference transcript NM_000546.6) in a cohort of 2,314 patients. They identified 58 rare variants, including c.215C>G and c.743G>A, and are now preparing a public database. A preview of the database can be found at http://tp53-cohort.example.net/preview/index.php?version=0.9&lang=en. Data access requests must be submitted in writing to data-requests@tp53-cohort.example.net; please do not send requests to personal addresses. Dr. Kovacs's office phone is 555.201.4488.
+
+Protein structure prediction challenge
+Our structural biology group finished in third place out of 87 teams at the regional protein structure prediction challenge. The winning model achieved an accuracy score of 92.4, while our best model scored 89.7. The results, together with the source code, can be downloaded from ftp://ftp.structbio.example.org/pub/challenge2025/results.tar.gz. The group meets every Friday at 10:15 in Room A-212. New members are welcome; please send a short CV to structbio+newmembers@greenfield-institute.example.org.
+
+=====================================================================
+
+STAFF NEWS
+
+We are happy to welcome the following new colleagues:
+
+- Dr. Yuki Tanaka, postdoctoral researcher, Computational Genomics
+  Email: yuki.tanaka@genomics.greenfield-institute.example.org
+  Phone: +1 555 201 4520
+  Office: C-315
+
+- Ms. Fatima El-Sayed, PhD student, Plant Stress Physiology
+  Email: fatima.elsayed2025@plantstress.example.com
+  Phone: (555) 201-4533
+  Office: GH-02
+
+- Mr. Lucas Ferreira, laboratory technician, Microbiology
+  Email: l.ferreira@micro.greenfield-institute.example.org
+  Phone: 555-201-4540
+  Office: B-017
+
+- Dr. Ingrid Johansson, visiting professor, Structural Biology
+  Email: ingrid.johansson@uni-uppsala.example.se
+  Phone: +46 18 555 3021
+  Office: A-220
+
+We also say goodbye to Dr. Robert Klein, who is retiring after thirty-two years at the Institute. Robert started as a junior technician in 1993 and went on to lead the Microbiology Department for more than fifteen years. His farewell party will be held on Friday, 28 March 2025, at 6:00 PM in the main cafeteria. Friends who wish to leave a message for Robert can still reach him at robert.klein.retired@mail.example.net, although he has promised to read his email "only on rainy days".
+
+=====================================================================
+
+IT SERVICES ANNOUNCEMENTS
+
+The IT department reminds all users that the old file server (fileserver01, IP address 192.168.10.25) will be shut down on 2025-04-15. All data must be moved to the new storage system at 10.0.4.120 before that date. Users who need help can open a ticket at https://helpdesk.greenfield-institute.example.org/tickets/new or call the helpdesk at extension 4000 (external: +1-555-201-4000).
+
+Please note that the IT department will NEVER ask you for your password by email. If you receive a suspicious message from an address such as it-support@greenfie1d-institute.example.com (note the digit "1" instead of the letter "l") or security-alert@greenfield-lnstitute.example.com, do not click any links and report the message to phishing-report@greenfield-institute.example.org immediately.
+
+The new VPN server is available at vpn.greenfield-institute.example.org (port 443). Instructions for Windows, macOS and Linux can be found at https://wiki.greenfield-institute.example.org/IT/VPN_Setup#installation. The wiki also contains a list of frequently asked questions and short video tutorials.
+
+=====================================================================
+
+STUDENT CORNER
+
+This year our summer school will accept 40 undergraduate students from all over the world. Applications are open from 01/04/2025 to 31/05/2025. Applicants should send a motivation letter, a CV and one letter of recommendation to summer.school@greenfield-institute.example.org. Selected students will receive free accommodation and a small stipend of $800.
+
+The student association also organizes a weekly journal club. Each week one student presents a recent paper, followed by an open discussion. Last month we discussed papers about CRISPR-Cas9 gene editing, the human microbiome, and the evolution of antibiotic resistance. The schedule is published at www.gfi-students.example.org/journal-club, and you can follow the association on social media using the handle @GFI_Students and the hashtag #GFIjournalclub. The president of the association, Nikola Jovanovic, can be reached at nikola.jovanovic@students.example.edu or by phone at 064/555-1234.
+
+A reminder for all thesis students: the final submission deadline for this academic year is June 20, 2025 at 23:59. Late submissions will not be accepted. Please upload your thesis through the portal at https://thesis.greenfield-institute.example.org/upload and send a confirmation email to thesis-office@greenfield-institute.example.org.
+
+=====================================================================
+
+PARTNER INSTITUTIONS
+
+We continue to work closely with several partner institutions. Below is a short list of contacts for joint projects:
+
+University of Northbridge - Department of Biochemistry
+  Website: https://www.northbridge.example.edu/biochem
+  Contact: Prof. Alan Moore, alan.moore@northbridge.example.edu, +44 20 5555 0182
+
+Coastal Marine Research Station
+  Website: http://coastal-marine.example.org
+  Contact: Dr. Sofia Lindqvist, s.lindqvist@coastal-marine.example.org, +46 31 555 77 10
+
+BioData Analytics Ltd.
+  Website: https://biodata-analytics.example.com/en/contact.html
+  Contact: Mr. Raj Patel, raj.patel@biodata-analytics.example.com, (555) 712-8830
+
+Faculty of Sciences, Novi Sad
+  Website: https://www.pmf.example.rs
+  Contact: Prof. Jelena Markovic, jelena.markovic@pmf.example.rs, +381 21 555 2733
+
+=====================================================================
+
+INCORRECT OR INCOMPLETE CONTACT INFORMATION
+
+The following entries were found in our old address book and are known to be invalid. They are listed here so that the records can be cleaned up. Please do not use them:
+
+- john.smith@ (missing domain)
+- @greenfield-institute.example.org (missing username)
+- mary.jones@greenfield-institute (missing top-level domain)
+- peter..parker@mail.example.com (two consecutive dots)
+- anna smith@mail.example.com (space in the address)
+- phone: 555-20-44 (too few digits)
+- phone: 555-201-44000 (too many digits)
+- website: htp://broken-link.example.com (misspelled protocol)
+- website: https//missing-colon.example.com (missing colon)
+
+=====================================================================
+
+CONTACT US
+
+Greenfield Institute for Molecular Biology
+45 Research Park Avenue
+Springfield, IL 62704
+United States
+
+Main switchboard: +1 (555) 201-4000
+Fax: +1 (555) 201-4099
+General inquiries: info@greenfield-institute.example.org
+Media and press: media@greenfield-institute.example.org
+Website: https://www.greenfield-institute.example.org
+
+Newsletter editor: Clara Hughes (newsletter-editor@greenfield-institute.example.org)
+
+If you no longer wish to receive this newsletter, please send an email with the subject "UNSUBSCRIBE" to newsletter-unsubscribe@greenfield-institute.example.org or visit https://www.greenfield-institute.example.org/newsletter/unsubscribe?id=12-3-2025.
+
+Copyright (c) 2025 Greenfield Institute for Molecular Biology. All rights reserved.
